@@ -80,6 +80,7 @@ Starts the backend on **8001**, the frontend on **5173**, and opens the browser.
 ```bash
 # Terminal 1 — backend
 cd backend
+python -m pip install -r requirements.txt
 set PYTHONPATH=%CD%                 # PowerShell: $env:PYTHONPATH=$PWD
 python -m uvicorn app.main:app --host 127.0.0.1 --port 8001
 
