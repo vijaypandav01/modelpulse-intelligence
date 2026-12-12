@@ -4,13 +4,21 @@
 
 ModelPulse Intelligence is a full-stack platform for teams that need to know *which AI model actually performs best* on their workload. Upload a dataset, capture model outputs, score them against weighted criteria, add human reviews, flag hallucinations, compare models side-by-side and export the results.
 
-Built with **FastAPI + React 19 + TypeScript + SQLite (PostgreSQL-ready)** and shipped with a realistic seeded workspace so every screen works on first run.
+Built with **FastAPI + React 19 + TypeScript + SQLite (PostgreSQL-ready)** and comes with a realistic demo workspace so every screen works on first run.
 
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.5-3178C6?logo=typescript&logoColor=white)](https://typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)](https://vitejs.dev)
+
+---
+
+## Why I built this
+
+I built this as a portfolio project after spending too much time comparing model outputs in scattered docs and spreadsheets. I wanted one place to store test cases, score responses with a consistent rubric, and actually see *why* one model beat another — not just a single average.
+
+This is a working prototype, not a production product. The biggest missing piece is live model integrations: right now responses are seeded or added manually. That's the next thing I want to build.
 
 ---
 
