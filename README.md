@@ -237,3 +237,5 @@ Upload either file from **Datasets**, choose a project, and the rows become test
 ---
 
 **ModelPulse Intelligence** — because shipping an AI feature without evaluation is just guessing.
+
+Built by **Vijay Pandav** · [GitHub](https://github.com/vijaypandav01)
