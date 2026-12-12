@@ -1,0 +1,55 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+ENV/
+
+# ---------- Environment / secrets ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Databases ----------
+*.db
+*.sqlite
+*.sqlite3
+backend/*.db
+backend/uploads/
+!backend/uploads/.gitkeep
+
+# ---------- Logs ----------
+*.log
+logs/
+backend.log
+uvicorn.log
+
+# ---------- Node / frontend ----------
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# ---------- OS / editors ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---------- Test / build artifacts ----------
+.pytest_cache/
+playwright-report/
+test-results/
+htmlcov/
+.coverage
